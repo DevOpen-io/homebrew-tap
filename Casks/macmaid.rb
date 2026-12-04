@@ -6,7 +6,7 @@ cask "macmaid" do
   desc "Safe macOS cleanup, disk analysis and application removal"
   homepage "https://github.com/DevOpen-io/MacMaid"
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   app "MacMaid.app"
   zap trash: ["~/.config/macmaid", "~/Library/Logs/MacMaid"]
 end
