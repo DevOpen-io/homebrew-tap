@@ -1,7 +1,7 @@
 cask "macmaid" do
-  version "0.23.0"
-  sha256 "6a31fe98ebf0cc5c6f00459383d1844287001441f4f3bcd020ce14dca3f30bd6"
-  url "https://github.com/DevOpen-io/MacMaid/releases/download/v0.23.0/MacMaid-0.23.0-arm64.dmg"
+  version "0.24.0"
+  sha256 "1cb202c29e2218cbf0ff70b34ff66a0b938e6d0f7d33e49698ce99a4a24bc80c"
+  url "https://github.com/DevOpen-io/MacMaid/releases/download/v0.24.0/MacMaid-0.24.0-arm64.dmg"
   name "MacMaid"
   desc "Safe macOS cleanup, disk analysis and application removal"
   homepage "https://github.com/DevOpen-io/MacMaid"
